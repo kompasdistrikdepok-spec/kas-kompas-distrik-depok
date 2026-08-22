@@ -1,2 +1,2 @@
-# kas-kompas-distrik-depok
-Aplikasi Keuangan KOMPAS Komunitas Perantau Asal Sukabumi Distrik Depo
+# Portal-kompas-distrik-depok
+web na KOMPAS Komunitas Perantau Asal Sukabumi Distrik Depo
